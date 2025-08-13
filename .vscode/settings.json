@@ -1,0 +1,27 @@
+{
+    "java.configuration.sources": [
+        {
+            "path": "src/main/java",
+            "encoding": "UTF-8"
+        },
+        {
+            "path": "src/test/java", 
+            "encoding": "UTF-8"
+        }
+    ],
+    "java.compile.nullAnalysis.mode": "automatic",
+    "java.configuration.workspaceCacheLimit": 90,
+    "java.configuration.updateBuildConfiguration": "interactive", 
+    "java.import.generatesMetadataFilesAtProjectRoot": false,
+    "java.project.sourcePaths": [
+        "src/main/java"
+    ],
+    "java.completion.enabled": true,
+    "java.debug.settings.enableRunDebugCodeLens": true,
+    "files.exclude": {
+        "**/.classpath": true,
+        "**/.project": true, 
+        "**/.settings": true,
+        "**/.factorypath": true
+    }
+}
